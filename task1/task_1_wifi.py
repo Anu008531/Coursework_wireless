@@ -49,21 +49,23 @@ def topology(args):
     ap1 = net.addAccessPoint("ap1", ssid=AP1["ssid"], mac=AP1["mac"],
                              mode="g", channel=AP1["channel"],
                              position=AP1["position"], range=AP1["range"],
-                             model="DI524", encrypt="wpa2", passwd=STUDENT_ID,
+                             model="DI524", #encrypt="wpa2", passwd=STUDENT_ID,
                              failMode="standalone")
     ap2 = net.addAccessPoint("ap2", ssid=AP2["ssid"], mac=AP2["mac"],
                              mode="g", channel=AP2["channel"],
                              position=AP2["position"], range=AP2["range"],
-                             model="DI524", encrypt="wpa2", passwd=STUDENT_ID,
+                             model="DI524", #encrypt="wpa2", passwd=STUDENT_ID,
                              failMode="standalone")
 
     info("*** Creating stations (Class C private addresses)\n")
     sta1 = net.addStation("sta1", mac=STA1["mac"], ip=STA1["ip"],
-                          position=STA1["position"], encrypt="wpa2",
-                          passwd=STUDENT_ID, min_v=1, max_v=5)
+                          position=STA1["position"], #encrypt="wpa2",
+                          #passwd=STUDENT_ID, 
+                          min_v=1, max_v=5)
     udp = net.addStation("udp", mac=UDP["mac"], ip=UDP["ip"],
-                         position=UDP["position"], encrypt="wpa2",
-                         passwd=STUDENT_ID)
+                         position=UDP["position"], #encrypt="wpa2",
+                         #passwd=STUDENT_ID)
+                        )   
 
     info("*** Configuring WiFi nodes\n")
     # newer mn_wifi: configureNodes(); older lab VMs: configureWifiNodes()
