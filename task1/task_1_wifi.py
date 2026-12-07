@@ -20,7 +20,7 @@ from mn_wifi.cli import CLI
 
 # ---------------------------------------------------------------------------
 # >>> CHANGE THESE TWO VALUES BEFORE YOU RUN <<<
-STUDENT_ID = "00000000"   # your student number = WPA2 password (8 digits is a valid WPA2 key)
+STUDENT_ID = "25091986"   # your student number = WPA2 password (8 digits is a valid WPA2 key)
 UDP_PORT = 5566           # your UDP port from the allocation list ("Traffic Config" sheet)
 # ---------------------------------------------------------------------------
 
