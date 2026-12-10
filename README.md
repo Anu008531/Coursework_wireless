@@ -128,9 +128,9 @@ The supplied script defines:
 Open `task2/task_2_onos_ring.py` and update the three values in the allocation section:
 
 ```python
-ASSIGNED_HOST = "h1"
-ASSIGNED_SERVER = "server1"
-TCP_PORT = 1110
+ASSIGNED_HOST = "h4"
+ASSIGNED_SERVER = "server2"
+TCP_PORT = 1185
 ```
 
 Replace these example/default values with the exact host, server and TCP port assigned to you. Do not use another student's allocation.

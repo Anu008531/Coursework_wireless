@@ -26,9 +26,9 @@ from mininet.log import setLogLevel, info
 
 # ---------------------------------------------------------------------------
 # >>> CHANGE THESE VALUES FROM THE ALLOCATION LIST BEFORE YOU RUN <<<
-ASSIGNED_HOST = "h1"         # TCP client  (e.g. h1 ... h6)
-ASSIGNED_SERVER = "server1"  # TCP server  ("server1" or "server2")
-TCP_PORT = 1110              # your TCP port number
+ASSIGNED_HOST = "h4"         # TCP client  (e.g. h1 ... h6)
+ASSIGNED_SERVER = "server2"  # TCP server  ("server1" or "server2")
+TCP_PORT = 1185             # your TCP port number
 # ---------------------------------------------------------------------------
 
 ONOS_IP = "127.0.0.1"

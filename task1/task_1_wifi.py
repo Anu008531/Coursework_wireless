@@ -19,9 +19,9 @@ from mn_wifi.net import Mininet_wifi
 from mn_wifi.cli import CLI
 
 # ---------------------------------------------------------------------------
-# >>> CHANGE THESE TWO VALUES BEFORE YOU RUN <<<
-STUDENT_ID = "25091986"   # your student number = WPA2 password (8 digits is a valid WPA2 key)
-UDP_PORT = 5566           # your UDP port from the allocation list ("Traffic Config" sheet)
+
+STUDENT_ID = "25091986"   # student number = WPA2 password (8 digits is a valid WPA2 key)
+UDP_PORT = 5641           # UDP port from the allocation list ("Traffic Config" sheet)
 # ---------------------------------------------------------------------------
 
 # Values recorded in Table 1 / Table 2 of the report. Keep them in sync.
