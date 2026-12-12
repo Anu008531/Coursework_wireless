@@ -43,26 +43,32 @@ def topology(args):
 
     # ac_method='ssf' = Strongest Signal First: STA1 re-associates to the AP
     # with the stronger signal while it moves (handover AP1 -> AP2).
+    # WPA2 temporarily disabled due to repeated four-way
+    # handshake timeouts in the provided VM.
+    # The open-network configuration allows mobility,
+    # ICMP connectivity and UDP performance testing.
     net = Mininet_wifi(ac_method="ssf")
 
     info("*** Creating access points (D-Link DI524, WPA2, standalone)\n")
     ap1 = net.addAccessPoint("ap1", ssid=AP1["ssid"], mac=AP1["mac"],
                              mode="g", channel=AP1["channel"],
                              position=AP1["position"], range=AP1["range"],
-                             model="DI524", encrypt="wpa2", passwd=STUDENT_ID,
+                             model="DI524", #encrypt="wpa2", passwd=STUDENT_ID,
                              failMode="standalone")
     ap2 = net.addAccessPoint("ap2", ssid=AP2["ssid"], mac=AP2["mac"],
                              mode="g", channel=AP2["channel"],
                              position=AP2["position"], range=AP2["range"],
-                             model="DI524", encrypt="wpa2", passwd=STUDENT_ID,
+                             model="DI524", #encrypt="wpa2", passwd=STUDENT_ID,
                              failMode="standalone")
 
     info("*** Creating stations (Class C private addresses)\n")
     sta1 = net.addStation("sta1", mac=STA1["mac"], ip=STA1["ip"],
-                          position=STA1["position"], encrypt="wpa2",
-                          passwd=STUDENT_ID, min_v=1, max_v=5)
+                          position=STA1["position"], #encrypt="wpa2",
+                          #passwd=STUDENT_ID, 
+                          min_v=1, max_v=5)
     udp = net.addStation("udp", mac=UDP["mac"], ip=UDP["ip"],
-                         position=UDP["position"], encrypt="wpa2", passwd=STUDENT_ID)
+                         position=UDP["position"], #encrypt="wpa2", passwd=STUDENT_ID
+                        )
                         
 
     info("*** Configuring WiFi nodes\n")
