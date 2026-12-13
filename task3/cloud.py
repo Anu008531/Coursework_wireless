@@ -96,6 +96,11 @@ def main():
     resolv.apply()
     try:
         net.start()
+
+        # Explicitly configure the default routes via the NAT gateway
+        h1.cmd("ip route replace default via 10.0.0.254")
+        h2.cmd("ip route replace default via 10.0.0.254")
+
         info("""
 *** Network up. Try:
     h1 ip route                      # default via 10.0.0.254 (nat0)
